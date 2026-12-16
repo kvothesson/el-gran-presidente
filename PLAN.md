@@ -37,12 +37,13 @@ Candidatos. Cada uno tiene que pasar la misma prueba: **¿se puede explicar en u
 
 | N° | Título tentativo | Idea | Modelo que ya existe |
 |---|---|---|---|
-| 003 | El Estado que contesta | Cada trámite y cada ley explicados por una IA pública, sobre la infraestructura del Decreto 002 | Mi Argentina, atención ciudadana |
-| 004 | Cada megavatio, una escuela | Formación técnica en las provincias que alojen centros de datos, financiada como condición del beneficio | Escuelas técnicas, convenios universidad-empresa |
-| 005 | El presupuesto en tu bolsillo | El presupuesto nacional en datos abiertos con un asistente que responde "¿en qué se gasta lo mío?" | Presupuesto Abierto (ya existe el portal) |
-| 006 | Los cerebros vuelven por fibra | Un régimen para que los profesionales argentinos en el exterior trabajen en proyectos del país sin tener que volver | Economía del conocimiento, trabajo remoto |
+| 004 | El Estado que contesta | Cada trámite y cada ley explicados por una IA pública, sobre la infraestructura del Decreto 002 | Mi Argentina, atención ciudadana |
+| 005 | Cada megavatio, una escuela | Formación técnica en las provincias que alojen centros de datos, financiada como condición del beneficio | Escuelas técnicas, convenios universidad-empresa |
+| 006 | El presupuesto en tu bolsillo | El presupuesto nacional en datos abiertos con un asistente que responde "¿en qué se gasta lo mío?" | Presupuesto Abierto (ya existe el portal) |
+| 007 | Los cerebros vuelven por fibra | Un régimen para que los profesionales argentinos en el exterior trabajen en proyectos del país sin tener que volver | Economía del conocimiento, trabajo remoto |
 
-- [ ] Elegir el 003 según lo que pase con la Fase 1.
+- [x] Decreto 003, "La firma" (15/12/2026): programa, guion, página propia e imagen. Se eligió por el calendario: la elección es en octubre de 2027.
+- [ ] Actualizar el 003 cuando Diputados vote la reforma electoral y cuando salgan los resultados de Aprender 2026.
 - [ ] Cada decreto nuevo: investigación, programa, guion, sección en la web, imagen y post.
 
 ## Fase 4 — Piloto real (2027)

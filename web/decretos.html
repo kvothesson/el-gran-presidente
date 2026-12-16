@@ -1,5 +1,5 @@
 <title>Los Decretos del Gran Presidente</title>
-<meta name="description" content="Dos propuestas abiertas: regalías en cómputo por los data centers en Argentina e IA de uso diario para cada ciudadano. Firma: Kvothesson.">
+<meta name="description" content="Tres propuestas abiertas. Firma: Kvothesson.">
 <link rel="stylesheet" href="marca.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -71,7 +71,7 @@ ol.articles p { color: var(--ink); }
 .fill.amber { background: var(--amber); }
 .zoom { font-family: var(--font-mono); font-size: .75rem; color: var(--muted); }
 .figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1rem; }
-.fig { display: grid; gap: .15rem; }
+.fig { display: grid; gap: .15rem; align-content: start; }
 .fig b { font-family: var(--font-display); font-size: 1.6rem; font-variant-numeric: tabular-nums; }
 .fig span { font-size: .9rem; color: var(--muted); }
 .note { font-size: .9rem; color: var(--muted); }
@@ -98,6 +98,11 @@ footer { border-top: 2px solid var(--ink); padding-top: 1.5rem; display: grid; g
 .kvo-firma svg { width: 16px; height: 16px; flex: none; }
 .disclaimer { font-size: .9rem; color: var(--muted); max-width: 38rem; }
 
+/* La hoja del Decreto 003 */
+.hoja { margin: 0; padding: 1.25rem; overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; font-family: var(--font-mono); font-size: .82rem; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; }
+.copiar { font: 700 1rem var(--font-display); color: var(--ground); background: var(--ice); border: 0; border-radius: 6px; padding: .7rem 1.1rem; cursor: pointer; }
+.copiar:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
 @media (max-width: 480px) {
   body { font-size: 1rem; }
   ol.articles li { grid-template-columns: 1fr; gap: .25rem; }
@@ -116,13 +121,14 @@ footer { border-top: 2px solid var(--ink); padding-top: 1.5rem; display: grid; g
       <circle cx="80" cy="80" r="8" fill="var(--ink)" stroke-width="6"/>
       <g fill="currentColor" stroke="none"><circle cx="80" cy="14" r="6"/><circle cx="137.2" cy="47" r="6"/><circle cx="137.2" cy="113" r="6"/><circle cx="80" cy="146" r="6"/><circle cx="22.8" cy="113" r="6"/><circle cx="22.8" cy="47" r="6"/></g>
     </svg></a>
-    <span class="label">Propuesta abierta · Octubre 2026</span>
+    <span class="label">Propuesta abierta · Actualizada en diciembre de 2026</span>
     <h1>Los Decretos del Gran Presidente</h1>
-    <p class="lede">El Gran Presidente es un personaje: todos los presidentes argentinos en una sola voz. Estos decretos son ficción en la forma y reales en el fondo. Son dos propuestas concretas, con números y fuentes, para que cualquiera las discuta, copie o mejore.</p>
+    <p class="lede">El Gran Presidente es un personaje: todos los presidentes argentinos en una sola voz. Estos decretos son ficción en la forma y reales en el fondo. Son tres propuestas concretas, con números y fuentes, para que cualquiera las discuta, copie o mejore.</p>
     <p class="thesis">El que saca petróleo de la Argentina paga regalías. El que usa nuestro frío para pensar, también: <strong>pero en cómputo</strong>.</p>
     <nav class="toc" aria-label="Contenido">
       <a href="#d001">Decreto 001</a>
       <a href="#d002">Decreto 002</a>
+      <a href="la-firma/">Decreto 003: La firma</a>
       <a href="#cuenta">La cuenta</a>
       <a href="#existe">Qué existe</a>
       <a href="#fuentes">Fuentes</a>
@@ -212,8 +218,18 @@ footer { border-top: 2px solid var(--ink); padding-top: 1.5rem; display: grid; g
     </ol>
   </section>
 
+  <section class="decree" id="d003">
+    <div class="decree-head">
+      <span class="label">Decreto 003 · Nuevo</span>
+      <h2><a href="la-firma/" style="color:inherit">La firma</a></h2>
+      <p class="oneline">Para alquilar un departamento se firma antes de entrar. Para gobernar un país, también.</p>
+    </div>
+    <p class="why">Cuatro compromisos con número y fecha (cuentas, deuda, trabajo y escuela) que cada candidato a presidente acepta o rechaza por escrito antes de la elección de 2027. Con la hoja lista para copiar.</p>
+    <p><a href="la-firma/">Leer el Decreto 003 completo</a></p>
+  </section>
+
   <section class="block" id="cuenta">
-    <h2>La cuenta</h2>
+    <h2>La cuenta de los decretos 001 y 002</h2>
     <div class="calc">
       <h3>¿Alcanza el 5% de un solo centro de datos de 500 MW?</h3>
       <p class="zoom">Millones de personas que pueden usar IA en un día, con 30.000 tokens cada una (una buena sesión de trabajo o estudio). Cielo: lo que da la regalía. Ámbar: la gente.</p>

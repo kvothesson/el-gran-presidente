@@ -14,6 +14,7 @@ El Gran Presidente es un personaje de ficción del Universo Austral, creado por 
 |---|---|---|
 | 001 | [El frío se cobra](decretos/001-el-frio-se-cobra/programa.md) | El que saca petróleo paga regalías. El que usa nuestro frío para hacer funcionar IA, también, pero en cómputo. |
 | 002 | [La biblioteca infinita](decretos/002-la-biblioteca-infinita/programa.md) | Sarmiento puso una biblioteca en cada pueblo. Ahora va una inteligencia en cada bolsillo, pagada con la regalía del frío. |
+| 003 | [La firma](decretos/003-la-firma/programa.md) | Cuatro compromisos con número y fecha que cada candidato acepta o rechaza por escrito antes de la elección de 2027. [Versión web](https://kvothesson.com/el-gran-presidente/la-firma/). |
 
 Cada carpeta tiene dos archivos:
 - **`programa.md`**: la propuesta técnica. Problema, medidas, la cuenta, implementación, preguntas abiertas y fuentes.

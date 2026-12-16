@@ -2,6 +2,7 @@
 
 post_1080x1350.png  -> X / Instagram / comunidad de YouTube
 og_1200x630.png     -> vista previa al compartir el link (og:image)
+og_la_firma_1200x630.png -> vista previa del Decreto 003
 """
 from pathlib import Path
 
@@ -114,6 +115,26 @@ def og():
     im.save(OUT / "og_1200x630.png")
 
 
+def og_la_firma():
+    W, H, M = 1200, 630, 64
+    im = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(im)
+    d.text((M, 56), "DECRETO 003 · LA FIRMA", font=font("consola.ttf", 22), fill=MUTED)
+    y = block(d, (M, 106), "Para alquilar un departamento se firma antes de entrar.",
+              font("bahnschrift.ttf", 60, bold=True), FG, 700)
+    y0 = y + 20
+    y = block(d, (M + 26, y0), "Para gobernar un país, también.", font("bahnschrift.ttf", 46), ICE, 660)
+    d.rectangle((M, y0 + 6, M + 5, y - 4), fill=AMBER)
+    x = 830
+    for i, punto in enumerate(("Cuentas", "Deuda", "Trabajo", "Escuela")):
+        yy = 118 + i * 88
+        d.text((x, yy), punto, font=font("bahnschrift.ttf", 38, bold=True), fill=FG)
+        d.line((x, yy + 60, W - M, yy + 60), fill=MUTED, width=2)
+    d.text((M, H - 78), "kvothesson.com/el-gran-presidente/la-firma", font=font("bahnschrift.ttf", 32, bold=True), fill=ICE)
+    im.save(OUT / "og_la_firma_1200x630.png")
+
+
 if __name__ == "__main__":
     post()
     og()
+    og_la_firma()
